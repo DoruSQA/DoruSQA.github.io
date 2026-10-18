@@ -1,0 +1,61 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cucumber-inspired logo</title>
+
+  <!-- Background transparent -->
+
+  <!-- Rear dark green shape -->
+  <path
+    fill="#00652D"
+    stroke="#FFFFFF"
+    stroke-width="7"
+    stroke-linejoin="round"
+    d="M276 87
+       C303 35 350 35 391 65
+       C424 88 459 96 474 112
+       L463 278
+       C457 342 423 391 373 420
+       L328 454
+       L315 411
+       C281 397 256 369 243 335
+       C226 291 233 220 248 166
+       C255 137 264 108 276 87Z"/>
+
+  <!-- Rear shape facial features -->
+  <g fill="#FFFFFF">
+    <path d="M311 150 C326 130 347 139 350 166 C353 188 344 202 337 208 C324 195 311 174 311 150Z"/>
+    <path d="M394 174 C416 155 438 164 433 184 C423 201 405 211 382 216 C382 199 385 185 394 174Z"/>
+    <path d="M312 241 C337 258 366 259 390 242 C377 275 340 281 312 241Z"/>
+    <path d="M290 318 C329 292 369 303 389 334 C356 324 323 322 290 318Z"/>
+    <ellipse cx="411" cy="284" rx="17" ry="10" transform="rotate(15 411 284)"/>
+    <ellipse cx="339" cy="357" rx="11" ry="22" transform="rotate(25 339 357)"/>
+  </g>
+
+  <!-- Front bright green shape -->
+  <path
+    fill="#00B83F"
+    stroke="#FFFFFF"
+    stroke-width="7"
+    stroke-linejoin="round"
+    d="M65 151
+       C91 111 137 91 190 91
+       C252 91 307 120 337 166
+       C368 214 373 279 352 335
+       C333 386 291 419 242 433
+       L198 466
+       L192 427
+       C143 423 101 398 76 359
+       C42 306 35 213 65 151Z"/>
+
+  <!-- Front shape facial features -->
+  <g fill="#FFFFFF">
+    <path d="M100 204 C118 177 147 184 155 210 C162 232 150 249 143 254 C125 242 108 225 100 204Z"/>
+    <path d="M203 172 C216 144 239 150 242 181 C244 204 235 222 226 232 C212 215 201 194 203 172Z"/>
+    <path d="M91 282 C112 259 143 258 163 280 C139 280 115 285 91 282Z"/>
+    <path d="M224 264 C246 243 275 249 287 269 C266 267 245 270 224 264Z"/>
+    <path d="M119 333 C158 348 204 338 244 308 C225 354 165 376 119 333Z"/>
+    <ellipse cx="88" cy="349" rx="17" ry="10" transform="rotate(-20 88 349)"/>
+    <ellipse cx="273" cy="350" rx="12" ry="20" transform="rotate(-35 273 350)"/>
+    <ellipse cx="150" cy="385" rx="12" ry="22" transform="rotate(25 150 385)"/>
+  </g>
+</svg>
