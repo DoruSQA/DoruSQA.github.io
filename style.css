@@ -421,3 +421,21 @@ footer p { margin: 0; }
 .repository-badge:hover::after {
   transform: translateY(0);
 }
+
+
+.github-mini-stats {
+    margin-top: 20px;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.github-mini-stats img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
